@@ -1,0 +1,59 @@
+# =============================================================================
+# TeamPulse AI — Python Dependencies
+# Tested with Python 3.12
+# Install with: pip install -r requirements.txt
+# =============================================================================
+
+# --- Core ML / Deep Learning ---------------------------------------------
+tensorflow
+keras
+scikit-learn
+numpy
+pandas
+scipy
+joblib
+
+# --- Explainable AI --------------------------------------------------------
+shap
+
+# --- Visualization -----------------------------------------------------
+plotly
+matplotlib
+seaborn
+networkx
+kaleido
+
+# --- Web App / Dashboard -------------------------------------------------
+streamlit
+streamlit-option-menu
+streamlit-extras
+
+# --- API / Backend -------------------------------------------------------
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# --- Database --------------------------------------------------------------
+SQLAlchemy
+
+# --- PDF Report Generation ------------------------------------------------
+reportlab
+fpdf2
+
+# --- Utilities ---------------------------------------------------------
+python-dotenv
+tqdm
+Faker
+pyyaml
+requests
+
+# --- Testing ---------------------------------------------------------------
+pytest
+pytest-cov
+httpx
+
+# --- Code Quality ------------------------------------------------------
+black
+flake8
+mypy

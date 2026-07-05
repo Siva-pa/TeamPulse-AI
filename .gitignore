@@ -1,0 +1,57 @@
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtual environments -------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# --- Environment variables -------------------------------------------------
+.env
+.env.local
+
+# --- Jupyter ----------------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Testing / coverage ------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# --- IDE ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+
+# --- OS ------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Streamlit ------------------------------------------------------------
+.streamlit/secrets.toml
+
+# --- Project-generated artifacts (regenerable via src/ scripts) -----------
+# Keep the folders in git, but not large generated binaries.
+data/*.csv
+models/*.keras
+models/*.pkl
+models/*.json
+database/*.db
+reports/*.png
+reports/*.pdf
+reports/*.json
+reports/explainability/*.png
+!data/.gitkeep
+!models/.gitkeep
+!database/.gitkeep
+!reports/.gitkeep
